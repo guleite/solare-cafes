@@ -12,7 +12,7 @@ const SOLARE_WHATSAPP = "5561000000000";
 // Endereço opcional para receber o lead (CRM, planilha, e-mail). Vazio = não envia.
 const SOLARE_LEAD_ENDPOINT = "";
 // Perfil do Instagram (vazio = link fica inativo)
-const SOLARE_INSTAGRAM = "";
+const SOLARE_INSTAGRAM = "https://instagram.com/solarecafes";
 
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
